@@ -1,0 +1,45 @@
+baseURL = "https://enterprise-security-audit.netlify.app"
+languageCode = "en-us"
+title = "Enterprise Security Audit"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+
+[params]
+  env = "production"
+  description = "Zero-trust architecture, SOC2 readiness, and CSPM guides for enterprise security teams."
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowToc = true
+  defaultTheme = "auto"
+
+  [params.homeInfoParams]
+    Title = "Enterprise Security Audit"
+    Content = "Real-world guides for zero-trust migration, SOC2 readiness, and cloud security posture management."
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Guides"
+    url = "/posts/"
+    weight = 1
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 2
