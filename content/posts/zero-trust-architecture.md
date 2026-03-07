@@ -4,6 +4,7 @@ date: 2026-03-05
 author: Senior Information Security Auditor
 tags: zero trust architecture, enterprise security, SaaS
 description: A detailed guide to implementing zero trust architecture in enterprise environments.
+---
 
 ## Introduction to Zero Trust Architecture
 The control gap here is that traditional security models rely on trusted networks and users, which can be exploited by attackers. The evidence shows that 80% of breaches involve compromised credentials. Here's what the framework requires: a zero trust architecture that verifies and secures all users and devices.

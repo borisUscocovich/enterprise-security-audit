@@ -4,6 +4,7 @@ date: 2026-03-05
 author: Senior Information Security Auditor
 tags: cloud security, enterprise risk, security posture management
 description: A detailed guide for enterprise buyers to manage cloud security posture effectively.
+---
 
 ## Introduction to Cloud Security Posture Management
 Cloud security posture management is a critical aspect of enterprise risk management, as it helps identify and mitigate security risks in cloud environments. The control gap here is that many enterprises lack a comprehensive approach to managing their cloud security posture. The evidence shows that this can lead to significant financial losses, with the average cost of a cloud security breach exceeding $1 million.
