@@ -2,7 +2,7 @@
 title: Comprehensive Guide to Cloud Security Posture Management
 date: 2026-03-05
 author: Senior Information Security Auditor
-tags: cloud security, enterprise risk, security posture management
+tags: ["cloud security", "enterprise risk", "security posture management"]
 description: A detailed guide for enterprise buyers to manage cloud security posture effectively.
 ---
 

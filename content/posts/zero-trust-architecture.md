@@ -2,7 +2,7 @@
 title: Comprehensive Guide to Zero Trust Architecture for Enterprise Buyers
 date: 2026-03-05
 author: Senior Information Security Auditor
-tags: zero trust architecture, enterprise security, SaaS
+tags: ["zero trust architecture", "enterprise security", "SaaS"]
 description: A detailed guide to implementing zero trust architecture in enterprise environments.
 ---
 

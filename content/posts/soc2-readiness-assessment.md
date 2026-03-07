@@ -2,7 +2,7 @@
 title: Comprehensive Guide to SOC2 Readiness Assessment for Enterprise Buyers
 date: 2026-03-05
 author: Senior Information Security Auditor
-tags: SOC2 Readiness Assessment, Enterprise Security, Compliance
+tags: ["SOC2 Readiness Assessment", "Enterprise Security", "Compliance"]
 description: A detailed guide to help enterprise teams prepare for SOC2 readiness assessments and choose the right tools for their needs.
 ---
 
